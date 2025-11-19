@@ -10,7 +10,7 @@
 <div align="left">
 
 ### Main Skills:
-[![My Skills](https://skillicons.dev/icons?i=ts,nestjs,java,spring,php,laravel,nodejs)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,nestjs,java,spring,golang,php,laravel,nodejs)](https://skillicons.dev)
 
 ### 🗄️ Databases:
 [![My Skills](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)](https://skillicons.dev)
